@@ -2,6 +2,8 @@
 
 I'm a software developer from Santa Fe, Argentina. I lead a development team at Flowing Code and work mostly with Java, Spring Boot and Vaadin on business systems, and lately on features that use language models.
 
+**Contact:** [brunoagretti@gmail.com](mailto:brunoagretti@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brunoagretti)
+
 Most of that work lives in private client repositories, so the cards below describe it in general terms.
 
 ### What I work on
@@ -84,5 +86,3 @@ Most of that work lives in private client repositories, so the cards below descr
     <td><img align="absmiddle" src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux" alt="Docker, GitHub Actions, Nginx, Linux"> <code>JUnit</code> <code>Playwright</code></td>
   </tr>
 </table>
-
-[LinkedIn](https://www.linkedin.com/in/brunoagretti)
