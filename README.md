@@ -1,6 +1,6 @@
 ## Hi, I'm Bruno
 
-I'm a software developer from Santa Fe, Argentina. I lead a development team at Flowing Code and work mostly with Java, Spring Boot and Vaadin on business systems, and lately on features that use language models.
+I'm a software developer and systems engineer from Santa Fe, Argentina. I lead a development team at Flowing Code and work mostly with Java, Spring Boot and Vaadin on business systems, and lately on features that use language models.
 
 <p>
   <a href="mailto:brunoagretti@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="28" align="absmiddle" alt="Email"></a> <a href="mailto:brunoagretti@gmail.com">brunoagretti@gmail.com</a>
